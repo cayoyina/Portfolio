@@ -1,9 +1,11 @@
 body {
     background-color: #ffd9f9;
+   
 }
 
+
 h1 {
-    position: relative;
+    position: static;
     color: #ff69b4;
     text-align: center;
     font-size: 3em;
@@ -13,7 +15,7 @@ h1 {
 }
 
 h2 {
-    position: relative;
+    position: static;
     color: #ff69b4;
     font-size: 2em;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
@@ -49,7 +51,8 @@ h2 {
     height: 500px;
     left: 2%;
     border: 10px solid #ffffff;
-    background-color: #ff69b4;
+    background-color: #e2bbdc;
+   
     border-radius: 25px;
     margin: 0 auto;
     margin-top: 50px;
@@ -61,4 +64,20 @@ h2 {
     border-radius: 15px;
     object-fit: cover;
     display: block;
+}
+
+.clickable-image:active {
+    transform: translateY(-15px);
+    box-shadow: 0px 15px 20px #ffffff;
+}
+
+.clickable-image:hover {
+    box-shadow: 0px 5px 15px 5px #ffffff;
+}
+
+.image-container:hover {
+    border: 10px solid #e2bbdc;
+    box-shadow: 0px 15px 20px #793858;
+    
+    transform: translateY(-7px);
 }
