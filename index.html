@@ -5,22 +5,89 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <script src="script.js"></script>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
+    <canvas id="animCanvas"> </canvas>
+
+
+    <img id="curtain-left" src="Media\Art\deco\curtain.PNG" height="500px" width="500px">
+
+    <img id="curtain-right" src="Media\Art\deco\curtain.PNG" height="500px" width="500px">
+
+
+
     <h1>Carolina Rosas Vallejo</h1>
     <h2>Portfolio</h2>
 
 
-
-    <div class="box1">
-        <p>こんいちは！カロリナです。今、日本語を勉強しています。だから日本語ができます。。。ちょっとだけ。。。
-            <br>わからない、わからない、わからない。。。 </br>
-            <br>何時も忙しいんだ、 </br>
-        </p>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Attention!</h2>
+            <p>It is strongly advised to view this portfolio on a personal computer or larger desktop, as it is not yet
+                optimized for the phone screen.
+            </p>
+        </div>
     </div>
+
+
+
+
+    <div class="flexfrog">
+        <div class="box1">
+            <p>こんいちは！カロリナです。今、日本語を勉強しています。だから日本語ができます。。。ちょっとだけ。。。
+                <br>わからない、わからない、わからない。。。 </br>
+                <br>何時も忙しいんだ、 </br>
+            </p>
+        </div>
+    </div>
+
+    <div class="flexfrog">
+
+        <div class="image-container">
+            <a href="page.html#art" target="archive">
+                <img src="dance-happy-dance.gif" class="clickable-image">
+            </a>
+        </div>
+
+
+        <div class="image-container">
+            <a href="page.html#comissions" target="archive">
+                <img src="dance-happy-dance.gif" class="clickable-image">
+            </a>
+        </div>
+
+
+        <div class="image-container">
+            <a href="page.html#animation" target="archive">
+                <img src="dance-happy-dance.gif" class="clickable-image">
+            </a>
+        </div>
+    </div>
+
+    <div class="flexfrog">
+        <div class="description-container">
+            <p>Art</p>
+        </div>
+
+
+        <div class="description-container">
+            <p>comissions &  
+                <br> art for projects
+            </p>
+        </div>
+
+
+        <div class="description-container">
+            <p>Animation</p>
+        </div>
+
+    </div>
+
+
 
     <div class="flexfrog">
         <div class="image-container">
@@ -40,31 +107,34 @@
                 <img src="dance-happy-dance.gif" class="clickable-image">
             </a>
         </div>
-
-
     </div>
 
     <div class="flexfrog">
-        <div class="image-container">
-            <a href="page.html" target="_blank">
-                <img src="dance-happy-dance.gif" class="clickable-image">
-            </a>
-        </div>
-
-        <div class="image-container">
-            <a href="page2.html" target="_blank">
-                <img src="dance-happy-dance.gif" class="clickable-image">
-            </a>
-        </div>
-
-        <div class="image-container">
-            <a href="page3.html" target="_blank" rel="noopener">
-                <img src="dance-happy-dance.gif" class="clickable-image">
-            </a>
+        <div class="description-container">
+            <p>Anime art</p>
         </div>
 
 
+        <div class="description-container">
+            <p>comissions</p>
+        </div>
+
+
+        <div class="description-container">
+            <p>Animation</p>
+        </div>
     </div>
+
+    <div class="flexfrog">
+        <div class="box1">
+            <p>こんいちは！カロリナです。今、日本語を勉強しています。だから日本語ができます。。。ちょっとだけ。。。
+                <br>わからない、わからない、わからない。。。 </br>
+                <br>何時も忙しいんだ、 </br>
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
