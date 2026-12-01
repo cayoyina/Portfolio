@@ -261,11 +261,12 @@ h2 {
 }
 
 .box1 {
+    z-index:99999999999999999999999999999999;
     display: flex;
     position: relative;
 
     width: 940px;
-    height: 250px;
+
 
     background-color: #fea5df;
 
@@ -307,6 +308,27 @@ box-shadow:
 } */
 }
 
+.box1>p {
+    font-size: 1.3em;
+
+    font-family: "Pixelify Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: lighter;
+    font-style: normal;
+
+    margin: 5%;
+
+}
+
+a {
+    font-size: 1em;
+    font-family: "Pixelify Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: lighter;
+    font-style: normal;
+    text-align: center;
+    margin-left: 7%;
+}
 
 .box-shadow {
     width: 948px;
@@ -333,13 +355,12 @@ box-shadow:
 }
 
 .flexfrog {
-    display: flex;
+   display: flex;
     justify-content: center;
     align-items: center;
     gap: 50px;
     margin-top: 50px;
 }
-
 
 
 /* Keyboard — stays in place */
@@ -351,6 +372,11 @@ box-shadow:
     margin-top: 50px;
     /* background-color: #382e25; */
     margin: 50px;
+
+    
+    .pics img {
+    pointer-events: none;
+}
 
 }
 
@@ -397,7 +423,7 @@ box-shadow:
 .framed1 {
     position: absolute;
     width: 310px;
-    
+
     top: 18%;
     left: 13.5%;
     z-index: 3;
@@ -407,7 +433,7 @@ box-shadow:
 .framed2 {
     position: absolute;
     width: 270px;
-    
+
     top: 18%;
     left: 18.5%;
     z-index: 3;
@@ -432,7 +458,7 @@ box-shadow:
 }
 
 .pics:hover .caption,
-.pics:hover .caption2{
+.pics:hover .caption2 {
     transform: translateY(70px);
 }
 
@@ -518,18 +544,12 @@ box-shadow:
 /* ------------------PAGE.HTML----------------- */
 /* ------------------PAGE.HTML----------------- */
 
-/* .flexfrog>img {
-    margin: 5%;
-    max-width: 100%;
-    max-height: 100%;
-    gap: auto;
-    margin-left: 15%;
-} */
 
-.flexfrog>img {
+
+/* .flexfrog>img {
     max-width: 100%;
     max-height: 100%;
-}
+} */
 
 /* .description2-container {
     display: flex;
@@ -538,7 +558,7 @@ box-shadow:
     font-size: 1em;
 
     margin-left: 5%;
-    margin-right: 15%;
+    margin-right: 15%; 
     margin-top: 5%;
     margin-bottom: 5%;
 
@@ -578,6 +598,7 @@ box-shadow:
     z-index: 1;
     text-align: center;
     margin: 10%;
+
 }
 
 #descrip2-bg {
@@ -586,7 +607,7 @@ box-shadow:
     width: 680px;
     z-index: 0;
     transform: translateX(-50%);
-    left: 54%;
+    left: 52%;
     top: -10%;
 }
 
@@ -596,14 +617,13 @@ box-shadow:
     font-weight: normal;
     font-style: normal;
 }
-
-#1 {
+ #1 {
     position: absolute;
-    left: 0%;
+    margin-left: 0%;
 }
 
 #a {
     position: relative;
     margin-left: 10px;
     margin-top: 5px;
-}
+} */
