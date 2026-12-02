@@ -82,6 +82,15 @@ h2 {
 
 }
 
+h3 {
+    color: #3d2e24;
+    font-family: "Pixelify Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: auto;
+    font-style: normal;
+    text-align: center;
+}
+
 #animCanvas {
     position: fixed;
     inset: 0;
@@ -107,7 +116,7 @@ h2 {
 
 .modal-content {
     background-color: rgb(252, 192, 210);
-    margin: 15% auto;
+    margin: 10% auto;
     padding: 20px;
     width: 60%;
     border-radius: 25px;
@@ -261,7 +270,7 @@ h2 {
 }
 
 .box1 {
-    z-index:99999999999999999999999999999999;
+    z-index: 99999999999999999999999999999999;
     display: flex;
     position: relative;
 
@@ -355,7 +364,7 @@ a {
 }
 
 .flexfrog {
-   display: flex;
+    display: flex;
     justify-content: center;
     align-items: center;
     gap: 50px;
@@ -373,10 +382,10 @@ a {
     /* background-color: #382e25; */
     margin: 50px;
 
-    
+
     .pics img {
-    pointer-events: none;
-}
+        pointer-events: none;
+    }
 
 }
 
@@ -617,7 +626,8 @@ a {
     font-weight: normal;
     font-style: normal;
 }
- #1 {
+
+#1 {
     position: absolute;
     margin-left: 0%;
 }
@@ -626,4 +636,4 @@ a {
     position: relative;
     margin-left: 10px;
     margin-top: 5px;
-} */
+}
